@@ -1,17 +1,8 @@
-# Archived: Project has Moved
-
-This repository is no longer maintained and has been archived for provenance.
-
-The project has continued under the name [Crush][crush], developed by the original author and the Charm team.
-
-Please follow [Crush][crush] for ongoing development.
-
-[crush]: https://github.com/charmbracelet/crush
-
-
 # ⌬ OpenCode
 
 <p align="center"><img src="https://github.com/user-attachments/assets/9ae61ef6-70e5-4876-bc45-5bcb4e52c714" width="800"></p>
+
+> **Note:** This repository (`qiyilei/opencode`) is a fork of the archived [`opencode-ai/opencode`](https://github.com/opencode-ai/opencode) project. Upstream development now continues as [Crush](https://github.com/charmbracelet/crush); this fork is maintained independently.
 
 > **⚠️ Early Development Notice:** This project is in early development and is not yet ready for production use. Features may change, break, or be incomplete. Use at your own risk.
 
@@ -48,7 +39,7 @@ OpenCode is a Go-based CLI application that brings AI assistance to your termina
 - [Custom Commands](#custom-commands)
 - [MCP (Model Context Protocol)](#mcp-model-context-protocol)
 - [LSP (Language Server Protocol)](#lsp-language-server-protocol)
-- [Using Github Copilot](#using-github-copilot)
+- [Using GitHub Copilot](#using-github-copilot)
 - [Using a self-hosted model provider](#using-a-self-hosted-model-provider)
 - [Development](#development)
 - [Acknowledgments](#acknowledgments)
@@ -61,7 +52,7 @@ OpenCode is a Go-based CLI application that brings AI assistance to your termina
 - **Multiple AI Providers**: Support for OpenAI, Anthropic Claude, Google Gemini, AWS Bedrock, Groq, Azure OpenAI, OpenRouter, and xAI
 - **Session Management**: Save and manage multiple conversation sessions
 - **Tool Integration**: AI can execute commands, search files, and modify code
-- **Vim-like Editor**: Integrated editor with text input capabilities
+- **Integrated Editor**: Multiline text input with attachment support
 - **Image Attachments**: Attach images to your messages via the built-in file picker (with image preview)
 - **Themes**: 9 built-in color themes (including Catppuccin, Dracula, Gruvbox, Tokyo Night) with light/dark terminal support
 - **Persistent Storage**: SQLite database for storing conversations and sessions
@@ -73,37 +64,21 @@ OpenCode is a Go-based CLI application that brings AI assistance to your termina
 
 ## Installation
 
-### Using the Install Script
+This fork is distributed as source code. Build it locally with Go 1.24.0 or newer:
 
 ```bash
-# Install the latest version
-curl -fsSL https://raw.githubusercontent.com/opencode-ai/opencode/refs/heads/main/install | bash
+# Clone the repository
+git clone https://github.com/qiyilei/opencode.git
+cd opencode
 
-# Install a specific version
-curl -fsSL https://raw.githubusercontent.com/opencode-ai/opencode/refs/heads/main/install | VERSION=0.1.0 bash
+# Build
+go build -o opencode
+
+# Run
+./opencode
 ```
 
-### Using Homebrew (macOS and Linux)
-
-```bash
-brew install opencode-ai/tap/opencode
-```
-
-### Using AUR (Arch Linux)
-
-```bash
-# Using yay
-yay -S opencode-ai-bin
-
-# Using paru
-paru -S opencode-ai-bin
-```
-
-### Using Go
-
-```bash
-go install github.com/opencode-ai/opencode@latest
-```
+Prebuilt binaries, Homebrew, and AUR packages are not provided by this fork; use the upstream [`opencode-ai/opencode`](https://github.com/opencode-ai/opencode) project if you prefer those distribution channels.
 
 ## Configuration
 
@@ -139,7 +114,7 @@ You can configure OpenCode using environment variables:
 | `ANTHROPIC_API_KEY`        | For Claude models                                                                |
 | `OPENAI_API_KEY`           | For OpenAI models                                                                |
 | `GEMINI_API_KEY`           | For Google Gemini models                                                         |
-| `GITHUB_TOKEN`             | For Github Copilot models (see [Using Github Copilot](#using-github-copilot))    |
+| `GITHUB_TOKEN`             | For GitHub Copilot models (see [Using GitHub Copilot](#using-github-copilot))    |
 | `VERTEXAI_PROJECT`         | For Google Cloud VertexAI (Gemini)                                               |
 | `VERTEXAI_LOCATION`        | For Google Cloud VertexAI (Gemini)                                               |
 | `GROQ_API_KEY`             | For Groq models                                                                  |
@@ -313,7 +288,7 @@ A JSON Schema for the configuration file is available in [`opencode-schema.json`
 
 ```json
 {
-  "$schema": "https://raw.githubusercontent.com/opencode-ai/opencode/main/opencode-schema.json"
+  "$schema": "https://raw.githubusercontent.com/qiyilei/opencode/main/opencode-schema.json"
 }
 ```
 
@@ -365,7 +340,7 @@ OpenCode supports a variety of AI models from different providers:
 
 ### Google
 
-- Gemini 2.5
+- Gemini 2.5 Pro
 - Gemini 2.5 Flash
 - Gemini 2.0 Flash
 - Gemini 2.0 Flash Lite
@@ -393,7 +368,7 @@ OpenCode supports a variety of AI models from different providers:
 - Claude 3.5 Sonnet / Claude 3.5 Haiku
 - Claude 3.7 Sonnet
 - Claude 3 Opus / Claude 3 Haiku
-- Gemini 2.5 / Gemini 2.5 Flash
+- Gemini 2.5 Pro / Gemini 2.5 Flash
 - DeepSeek R1 (free)
 
 ### xAI
@@ -414,7 +389,7 @@ OpenCode supports a variety of AI models from different providers:
 
 ### Google Cloud VertexAI
 
-- Gemini 2.5
+- Gemini 2.5 Pro
 - Gemini 2.5 Flash
 
 ### Local (self-hosted)
@@ -501,9 +476,8 @@ The output format is implemented as a strongly-typed `OutputFormat` in the codeb
 | Shortcut | Action                                  |
 | -------- | --------------------------------------- |
 | `Ctrl+N` | Create new session                      |
-| `Ctrl+X` | Cancel current operation/generation     |
+| `Esc`    | Cancel generation or exit writing mode  |
 | `i`      | Focus editor (when not in writing mode) |
-| `Esc`    | Exit writing mode and focus messages    |
 
 ### Editor Shortcuts
 
@@ -535,6 +509,7 @@ The output format is implemented as a strongly-typed `OutputFormat` in the codeb
 | `↓` or `j` | Move down         |
 | `←` or `h` | Previous provider |
 | `→` or `l` | Next provider     |
+| `Enter`    | Select model      |
 | `Esc`      | Close dialog      |
 
 ### Permission Dialog Shortcuts
@@ -545,7 +520,7 @@ The output format is implemented as a strongly-typed `OutputFormat` in the codeb
 | `→` or `right` or `tab` | Switch options right         |
 | `Enter` or `space`      | Confirm selection            |
 | `a`                     | Allow permission             |
-| `A`                     | Allow permission for session |
+| `s`                     | Allow permission for session |
 | `d`                     | Deny permission              |
 
 ### Logs Page Shortcuts
@@ -580,7 +555,7 @@ OpenCode's AI assistant has access to various tools to help with coding tasks:
 | `view`        | View file contents          | `file_path` (required), `offset` (optional), `limit` (optional)                          |
 | `write`       | Write to files              | `file_path` (required), `content` (required)                                             |
 | `edit`        | Edit files                  | Various parameters for file editing                                                      |
-| `patch`       | Apply patches to files      | `file_path` (required), `diff` (required)                                                |
+| `patch`       | Apply patches to files      | `patch_text` (required)                                                                  |
 | `diagnostics` | Get diagnostics information | `file_path` (optional)                                                                   |
 
 ### Other Tools
@@ -597,15 +572,23 @@ OpenCode's AI assistant has access to various tools to help with coding tasks:
 OpenCode is built with a modular architecture:
 
 - **cmd**: Command-line interface using Cobra
-- **internal/app**: Core application services
+- **internal/app**: Core application services and dependency wiring
+- **internal/completions**: Shell completion helpers
 - **internal/config**: Configuration management
-- **internal/db**: Database operations and migrations
-- **internal/llm**: LLM providers and tools integration
-- **internal/tui**: Terminal UI components and layouts
+- **internal/db**: SQLite database operations and migrations
+- **internal/diff**: Patch and diff parsing
+- **internal/fileutil**: File system helpers
+- **internal/format**: Output formatting for non-interactive mode
+- **internal/history**: File change tracking
+- **internal/llm**: LLM providers, models, agents, prompts, and tools
 - **internal/logging**: Logging infrastructure
+- **internal/lsp**: Language Server Protocol client
 - **internal/message**: Message handling
+- **internal/permission**: Permission system
+- **internal/pubsub**: Event pub/sub broker
 - **internal/session**: Session management
-- **internal/lsp**: Language Server Protocol integration
+- **internal/tui**: Terminal UI components and layouts
+- **internal/version**: Build version metadata
 
 ## Custom Commands
 
@@ -773,24 +756,24 @@ The AI assistant can access LSP features through the `diagnostics` tool, allowin
 
 While the LSP client implementation supports the full LSP protocol (including completions, hover, definition, etc.), currently only diagnostics are exposed to the AI assistant.
 
-## Using Github Copilot
+## Using GitHub Copilot
 
 _Copilot support is currently experimental._
 
 ### Requirements
 - [Copilot chat in the IDE](https://github.com/settings/copilot) enabled in GitHub settings
 - One of:
-  - VSCode Github Copilot chat extension
-  - Github `gh` CLI
-  - Neovim Github Copilot plugin (`copilot.vim` or `copilot.lua`)
-  - Github token with copilot permissions
+  - VS Code GitHub Copilot chat extension
+  - GitHub `gh` CLI
+  - Neovim GitHub Copilot plugin (`copilot.vim` or `copilot.lua`)
+  - GitHub token with Copilot permissions
 
-If using one of the above plugins or cli tools, make sure you use the authenticate
-the tool with your github account. This should create a github token at one of the following locations:
+If using one of the above plugins or CLI tools, make sure you authenticate
+the tool with your GitHub account. This should create a GitHub token at one of the following locations:
 - ~/.config/github-copilot/[hosts,apps].json
 - $XDG_CONFIG_HOME/github-copilot/[hosts,apps].json
 
-If using an explicit github token, you may either set the $GITHUB_TOKEN environment variable or add it to the opencode.json config file at `providers.copilot.apiKey`.
+If using an explicit GitHub token, you may either set the `GITHUB_TOKEN` environment variable or add it to the `.opencode.json` config file at `providers.copilot.apiKey`.
 
 ## Using a self-hosted model provider
 
@@ -831,10 +814,6 @@ You can also configure a self-hosted model in the configuration file under the `
 ### Building from Source
 
 ```bash
-# Clone the repository
-git clone https://github.com/opencode-ai/opencode.git
-cd opencode
-
 # Build
 go build -o opencode
 
