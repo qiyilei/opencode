@@ -1,0 +1,850 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "mcp-excalidraw-server",
+  "elements": [
+    {
+      "id": "z1",
+      "type": "rectangle",
+      "x": 80,
+      "y": 176,
+      "width": 1020,
+      "height": 168,
+      "backgroundColor": "#FAFAFA",
+      "strokeColor": "#7373732E",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.899Z",
+      "updatedAt": "2026-12-30T07:48:41.051Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2qbxcypmtycxmyd"
+      ]
+    },
+    {
+      "id": "z2",
+      "type": "rectangle",
+      "x": 80,
+      "y": 400,
+      "width": 1020,
+      "height": 168,
+      "backgroundColor": "#FAFAFA",
+      "strokeColor": "#7373732E",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:41.890Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2qzdivxc1dv0s8"
+      ]
+    },
+    {
+      "id": "z3",
+      "type": "rectangle",
+      "x": 80,
+      "y": 624,
+      "width": 1020,
+      "height": 188,
+      "backgroundColor": "#FAFAFA",
+      "strokeColor": "#7373732E",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:42.725Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2rmjy2zjcuo1b0o"
+      ]
+    },
+    {
+      "id": "z4",
+      "type": "rectangle",
+      "x": 80,
+      "y": 868,
+      "width": 1020,
+      "height": 168,
+      "backgroundColor": "#FAFAFA",
+      "strokeColor": "#7373732E",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:43.583Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2safez5vgjsw35"
+      ]
+    },
+    {
+      "id": "z5",
+      "type": "rectangle",
+      "x": 1140,
+      "y": 624,
+      "width": 280,
+      "height": 416,
+      "backgroundColor": "#FAFAFA",
+      "strokeColor": "#7373732E",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:44.412Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2sxfeqalnl3hm4e"
+      ]
+    },
+    {
+      "id": "l_title",
+      "type": "text",
+      "x": 80,
+      "y": 60,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "通用 Web 应用架构",
+      "fontSize": 28,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:47:59.900Z",
+      "version": 1,
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_intro",
+      "type": "text",
+      "x": 80,
+      "y": 104,
+      "strokeColor": "#404040",
+      "opacity": 100,
+      "text": "一次请求自上而下穿过四层：接入层负责分发与安全，应用层承载业务逻辑，数据层负责持久化，外部能力按需调用。",
+      "fontSize": 16,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:47:59.900Z",
+      "version": 1,
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_z1",
+      "type": "text",
+      "x": 120,
+      "y": 200,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "① 客户端层",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:41.059Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2qbxcypmtycxmyd"
+      ],
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_z2",
+      "type": "text",
+      "x": 120,
+      "y": 424,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "② 接入层",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:41.896Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2qzdivxc1dv0s8"
+      ],
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_z3",
+      "type": "text",
+      "x": 120,
+      "y": 648,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "③ 应用层",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:42.731Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2rmjy2zjcuo1b0o"
+      ],
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_z4",
+      "type": "text",
+      "x": 120,
+      "y": 892,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "④ 数据层",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:43.588Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2safez5vgjsw35"
+      ],
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "l_z5",
+      "type": "text",
+      "x": 1180,
+      "y": 648,
+      "strokeColor": "#0A0A0A",
+      "opacity": 100,
+      "text": "⑤ 外部服务",
+      "fontSize": 20,
+      "fontFamily": 2,
+      "createdAt": "2026-12-30T07:47:59.900Z",
+      "updatedAt": "2026-12-30T07:48:44.417Z",
+      "version": 2,
+      "groupIds": [
+        "my9u2sxfeqalnl3hm4e"
+      ],
+      "textAlign": "left",
+      "verticalAlign": "top"
+    },
+    {
+      "id": "n_web",
+      "type": "rectangle",
+      "x": 120,
+      "y": 240,
+      "width": 450,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "Web 浏览器\n（React SPA）"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_mobile",
+      "type": "rectangle",
+      "x": 610,
+      "y": 240,
+      "width": 450,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "移动 App\n（iOS / 安卓）"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_cdn",
+      "type": "rectangle",
+      "x": 120,
+      "y": 464,
+      "width": 450,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "CDN 边缘缓存\n静态资源分发"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_gw",
+      "type": "rectangle",
+      "x": 610,
+      "y": 464,
+      "width": 450,
+      "height": 80,
+      "backgroundColor": "#EEEFFF",
+      "strokeColor": "#654ACB",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "API 网关\n路由 · 鉴权 · 限流"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_async",
+      "type": "rectangle",
+      "x": 120,
+      "y": 688,
+      "width": 280,
+      "height": 100,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "异步任务 Worker\n消费队列 · 重试 · 补偿"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_core",
+      "type": "rectangle",
+      "x": 440,
+      "y": 688,
+      "width": 620,
+      "height": 100,
+      "backgroundColor": "#654ACB",
+      "strokeColor": "#654ACB",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "核心业务服务\n用户 · 订单 · 支付 · 权限"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_cache",
+      "type": "rectangle",
+      "x": 120,
+      "y": 932,
+      "width": 286,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "缓存（Redis）\n会话 · 热点数据"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_db",
+      "type": "rectangle",
+      "x": 446,
+      "y": 932,
+      "width": 286,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "关系数据库\nPostgreSQL · 主从"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_oss",
+      "type": "rectangle",
+      "x": 772,
+      "y": 932,
+      "width": 286,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "对象存储\n图片 · 附件 · 备份"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_pay",
+      "type": "rectangle",
+      "x": 1140,
+      "y": 696,
+      "width": 280,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "支付网关\n回调 · 对账"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_notify",
+      "type": "rectangle",
+      "x": 1140,
+      "y": 816,
+      "width": 280,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "通知服务\n邮件 · 短信"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "n_api",
+      "type": "rectangle",
+      "x": 1140,
+      "y": 936,
+      "width": 280,
+      "height": 80,
+      "backgroundColor": "#FFFFFF",
+      "strokeColor": "#7373735C",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "label": {
+        "text": "第三方 API\n地图 · 风控"
+      },
+      "roundness": {
+        "type": 3
+      },
+      "fillStyle": "solid",
+      "createdAt": "2026-12-30T07:47:59.901Z",
+      "updatedAt": "2026-12-30T07:47:59.901Z",
+      "version": 1
+    },
+    {
+      "id": "a_web_cdn",
+      "type": "arrow",
+      "x": 345,
+      "y": 328,
+      "width": 0,
+      "height": 224,
+      "backgroundColor": "transparent",
+      "strokeColor": "#737373",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "start": {
+        "id": "n_web"
+      },
+      "end": {
+        "id": "n_cdn"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_web_gw",
+      "type": "arrow",
+      "x": 439.7757958046864,
+      "y": 323.3260780821424,
+      "width": 490,
+      "height": 224,
+      "backgroundColor": "transparent",
+      "strokeColor": "#737373",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          300.4484083906272,
+          137.34784383571525
+        ]
+      ],
+      "start": {
+        "id": "n_web"
+      },
+      "end": {
+        "id": "n_gw"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_mobile_gw",
+      "type": "arrow",
+      "x": 835,
+      "y": 328,
+      "width": 0,
+      "height": 224,
+      "backgroundColor": "transparent",
+      "strokeColor": "#654ACB",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          128
+        ]
+      ],
+      "start": {
+        "id": "n_mobile"
+      },
+      "end": {
+        "id": "n_gw"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_gw_core",
+      "type": "arrow",
+      "x": 817.738721204256,
+      "y": 551.5192851553422,
+      "width": 85,
+      "height": 234,
+      "backgroundColor": "transparent",
+      "strokeColor": "#654ACB",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -46.844963776033296,
+          128.96142968931554
+        ]
+      ],
+      "start": {
+        "id": "n_gw"
+      },
+      "end": {
+        "id": "n_core"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_core_db",
+      "type": "arrow",
+      "x": 711.063669620576,
+      "y": 794.5906913589145,
+      "width": 161,
+      "height": 234,
+      "backgroundColor": "transparent",
+      "strokeColor": "#654ACB",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -90.00768112149376,
+          130.8186172821711
+        ]
+      ],
+      "start": {
+        "id": "n_core"
+      },
+      "end": {
+        "id": "n_db"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_core_cache",
+      "type": "arrow",
+      "x": 638.7293733691666,
+      "y": 791.4647364098871,
+      "width": 487,
+      "height": 234,
+      "backgroundColor": "transparent",
+      "strokeColor": "#737373",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -285.270712550299,
+          137.07052718022578
+        ]
+      ],
+      "start": {
+        "id": "n_core"
+      },
+      "end": {
+        "id": "n_cache"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_core_oss",
+      "type": "arrow",
+      "x": 789.8665843449668,
+      "y": 794.5380650710438,
+      "width": 165,
+      "height": 234,
+      "backgroundColor": "transparent",
+      "strokeColor": "#737373",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          92.31811336134854,
+          130.92386985791245
+        ]
+      ],
+      "start": {
+        "id": "n_core"
+      },
+      "end": {
+        "id": "n_oss"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:36.322Z",
+      "version": 1
+    },
+    {
+      "id": "a_core_pay",
+      "type": "arrow",
+      "x": 1067.9999430408361,
+      "y": 736.8000002149403,
+      "width": 64,
+      "height": 1,
+      "backgroundColor": "transparent",
+      "strokeColor": "#737373",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": null,
+      "fillStyle": "solid",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          64.00011391832777,
+          -0.2415098638427935
+        ]
+      ],
+      "start": {
+        "id": "n_core"
+      },
+      "end": {
+        "id": "n_pay"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "elbowed": false,
+      "createdAt": "2026-12-30T07:48:36.322Z",
+      "updatedAt": "2026-12-30T07:48:55.060Z",
+      "version": 2
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#F7F6F5",
+    "gridSize": null
+  }
+}
